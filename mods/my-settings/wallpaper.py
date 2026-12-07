@@ -37,6 +37,9 @@ def sips(src, dst, size):
 def thumbs(folder, out):
     os.makedirs(out, exist_ok=True)
     items = []
+    if not os.path.isdir(folder):  # no folder yet (fresh install): an empty grid, not an error
+        print(json.dumps(items))
+        return
     for name in sorted(os.listdir(folder), key=str.lower):
         src = os.path.join(folder, name)
         if not name.lower().endswith(EXTS) or not os.path.isfile(src):

@@ -1,9 +1,22 @@
-// Modified for NA29 Islands by NA29: interface and behavior.
-// Licensed under Apache-2.0; see LICENSE, NOTICE and THIRD_PARTY.md.
 // A text prompt. Enter saves, Esc cancels.
 import { View, div } from "gpui-kit";
 import { v_flex, h_flex, InputState, Input } from "gpui-base";
 import { run, props, closeOverlay, theme } from "herdr";
+import { div as sqDiv } from "gpui-kit";
+import { shared as sqShared } from "herdr";
+
+// Personal: the Square corners setting (rice "look.square") squares every corner drawn with
+// .rounded*(n) (circles from .rounded_full stay round). Patched once on the shared element prototype.
+{
+  const p = Object.getPrototypeOf(sqDiv());
+  for (const m of ["rounded", "rounded_t", "rounded_b", "rounded_l", "rounded_r", "rounded_tl", "rounded_tr", "rounded_bl", "rounded_br"]) {
+    const key = `__square_${m}`;
+    if (!p[key] && typeof p[m] === "function") {
+      p[key] = p[m];
+      p[m] = function (n) { return p[key].call(this, (sqShared("rice") ?? {})["look.square"] ? 0 : n); };
+    }
+  }
+}
 
 export default class Prompt extends View {
   init(_props, cx) {
@@ -35,18 +48,18 @@ export default class Prompt extends View {
   render() {
     const t = theme();
     const p = props() ?? {};
-    const label = (text) => div().pt(16).pb(7).text_size(11.5).text_color(t.dim).child(text);
-    const button = (id, text, primary, action) => h_flex().id(id).h(32).px(14).items_center().rounded(8)
+    const label = (text) => div().pt(16).pb(7).text_size(12).text_color(t.dim).child(text);
+    const button = (id, text, primary, action) => h_flex().id(id).h(32).px(14).items_center().rounded(6)
       .border_1().border_color(primary ? t.solid : t.input).bg(primary ? t.solid : t.raised)
-      .text_color(primary ? t.solid_foreground : t.foreground).text_size(12.5).font_medium().cursor_pointer()
+      .text_color(primary ? t.solid_foreground : t.foreground).text_size(13).font_medium().cursor_pointer()
       .hover(s => s.opacity(0.88)).on_click(action).child(text);
     return v_flex().id("prompt").track_focus(this.handle).on_key_down((e, cx) => this.key(e, cx))
-      .w_full().min_h(0).p(18).bg(t.popover).text_color(t.foreground)
-      .child(h_flex().items_center().child(div().flex_1().text_size(15).font_semibold().child((p.title ?? "").replace(/^./, (c) => c.toUpperCase())))
+      .size_full().min_h(0).p(18).bg(t.chrome).rounded(12).border_1().border_color(t.border).overflow_hidden().text_color(t.foreground)
+      .child(h_flex().items_center().child(div().flex_1().text_size(14).font_semibold().child((p.title ?? "").replace(/^./, (c) => c.toUpperCase())))
         .child(div().text_size(11).text_color(t.dim).child("Esc")))
       .child(label("Name"))
-      .child(Input.new(this.input).h(36).px(10).rounded(9).border_1().border_color(this.inputFocused ? t.accent : t.input).bg(t.background).text_size(12.8).text_color(t.foreground))
-      .when(Boolean(p.hint), el => el.child(div().pt(6).text_size(11.5).text_color(t.dim).child(p.hint)))
+      .child(Input.new(this.input).h(36).px(10).rounded(6).border_1().border_color(this.inputFocused ? t.accent : t.input).bg(t.background).text_size(13).text_color(t.foreground))
+      .when(Boolean(p.hint), el => el.child(div().pt(6).text_size(12).text_color(t.dim).child(p.hint)))
       .child(h_flex().pt(20).gap(8).justify_end()
         .child(button("pm-cancel", "Cancel", false, () => closeOverlay(p.overlay)))
         .child(button("pm-save", "Save", true, () => this.submit())));

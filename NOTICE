@@ -10,7 +10,8 @@ https://github.com/herdrdev/herdr-layout-examples
 
 Changes include the islands layout, workspace presentation, navigation, settings
 system, themes, activity views, files/changes panel, status/usage panels and
-prefix-menu behavior.
+prefix-menu behavior, window styles, sidebar agent views, the context panel and
+the usage dashboard.
 Layout cloned_from metadata and mod source comments retain provenance.
 
 Included Lucide/Feather icons retain their ISC/MIT terms:

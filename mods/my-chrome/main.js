@@ -1,5 +1,3 @@
-// Modified for NA29 Islands by NA29: interface and behavior.
-// Licensed under Apache-2.0; see LICENSE, NOTICE and THIRD_PARTY.md.
 import { View, div, image, svg } from "gpui-kit";
 import { h_flex, v_flex } from "gpui-base";
 import { theme, run, props, window, shared, setShared, updates, layout, spaces, settings } from "herdr";

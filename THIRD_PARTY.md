@@ -14,11 +14,16 @@
   [Tokyo Night](https://github.com/folke/tokyonight.nvim), [Dracula](https://draculatheme.com),
   [Gruvbox](https://github.com/morhetz/gruvbox), [Nord](https://www.nordtheme.com),
   [Kanagawa](https://github.com/rebelot/kanagawa.nvim), [Everforest](https://github.com/sainnhe/everforest),
-  [Solarized](https://ethanschoonover.com/solarized/), [GitHub's Primer](https://primer.style)
-  and Rosé Pine. The theme files contain color values only.
+  [Solarized](https://ethanschoonover.com/solarized/), [GitHub's Primer](https://primer.style),
+  [Atom's One Light](https://github.com/atom/atom/tree/master/packages/one-light-syntax)
+  and Rosé Pine, in their dark and light variants. The theme files contain color values only.
+
+- `mods/sleek-workspaces/codex.svg` is Herdr's Codex program icon without its
+  white tile. `mods/sleek-usage/rates.json` is a snapshot of public model prices,
+  used only to estimate costs offline.
 
 The package ships a gradient background, a generic wallpaper folder and Herdr's
-default notification sounds.
+default notification sounds. No notification image ships with `my-ping`.
 
 ## Licenses
 

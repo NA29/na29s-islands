@@ -1,14 +1,18 @@
-# Bring your own wallpaper
+# Bring your own art and sounds
 
-The distributed background is a two-stop gradient: `#342d40` → `#162a37`, at 145°.
-No wallpaper art, audio, fonts, caches, or activity history are distributed here.
+The distributed background is a two-stop gradient: `#342d40` → `#162a37`, at 145°,
+shown when Settings → Wallpaper is on (it's off by default, so the window uses the
+theme's own background). No wallpaper art, audio, images, fonts, caches or activity
+history are distributed here.
 
-Put an image you own or have permission to use in `~/Pictures/Wallpapers`, then
-choose it in **Settings → Wallpaper**. The picker copies a display-sized image
-into your local Herdr config and creates local thumbnails. Those files belong
-to your installation, not this repo. Herdr's built-in notification sounds are
-used unless you choose your own.
+- **Wallpaper**: put an image you own or have permission to use in
+  `~/Pictures/Wallpapers` (or pick another folder in Settings → Wallpaper), then
+  choose it there. The picker copies a display-sized image into your local Herdr
+  config and creates local thumbnails. Those files belong to your installation.
+- **Sounds**: Herdr's built-in notification sounds are used unless you choose your
+  own MP3s from `~/.config/herdr-app/sounds` or a macOS alert in Settings → Sounds.
+- **Thumbs-up**: Settings → Sounds → Thumbs-up shows `mods/my-ping/thumbs-up.png`
+  beside Herdr's notification. Add a square PNG of your own there first.
 
-The wallpaper in the screenshots is third-party art; it is not included and not
-licensed by this repo. Screenshots are real Herdr frames, so their opacity and
-accent values can differ slightly from the defaults that install.
+Screenshots are real Herdr frames of demo workspaces, so status-bar readings,
+usage numbers and agent output are whatever was live when they were taken.

@@ -1,5 +1,3 @@
-// Modified for NA29 Islands by NA29: interface and behavior.
-// Licensed under Apache-2.0; see LICENSE, NOTICE and THIRD_PARTY.md.
 // Personal: agent usage limits (5-hour and 7-day), drawn as a btop-style box under the
 // workspaces in my-combined.
 //   Claude Code  ~/.cache/agent-usage/claude.json, written by ~/.claude/statusline.sh
