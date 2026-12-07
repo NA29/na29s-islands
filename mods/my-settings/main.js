@@ -43,11 +43,11 @@ const DEFAULTS = {
   "background.dim": 0,
   "background.fit": "cover",
   "background.gradient": ["#342d40", "#162a37", 145],
-  "background.image": "backgrounds/gwen-wallpaper.jpg",
+  "background.image": "backgrounds/na29-aurora.jpg",
   "background.kind": "image",
-  "background.on": true,
+  "background.on": false,
   "background.solid": "#08070c",
-  "background.source": "~/Pictures/Images/Wallpapers/gwen-lol-4k-wallpaper-uhdpaper.com-762@5@l.jpg",
+  "background.source": "",
   "bar.agents": true, "bar.battery": true, "bar.clock24": true, "bar.cpu": true, "bar.date": true,
   "bar.memory": true, "bar.music": true, "bar.musicControls": true, "bar.time": true, "bar.wispr": true,
   "keys.hjkl": true, "keys.namedSpaces": true, "keys.prefix": "ctrl-a", "keys.repeatMs": 500, "keys.settingsPanel": true,
@@ -59,7 +59,7 @@ const DEFAULTS = {
   "terminal.font": null, "terminal.fontSize": null, "terminal.padding": 14,
   "transparency.cards": 100, "transparency.chrome": 80, "transparency.on": true, "transparency.panes": 100,
   "usage.claude": true, "usage.codex": true, "usage.mode": "recent",
-  "wallpaper.folder": "~/Pictures/Images/Wallpapers",
+  "wallpaper.folder": "~/Pictures/Wallpapers",
 };
 
 const SECTIONS = [

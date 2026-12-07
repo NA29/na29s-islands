@@ -1,9 +1,10 @@
 # Bring your own art and sounds
 
-The distributed background is a two-stop gradient: `#342d40` → `#162a37`, at 145°,
-shown when Settings → Wallpaper is on (it's off by default, so the window uses the
-theme's own background). No wallpaper art, audio, images, fonts, caches or activity
-history are distributed here.
+By default the window uses the theme's own dark background. Turning on Settings →
+Wallpaper shows `backgrounds/na29-aurora.jpg`, an original image made for this repo
+(generated in code, Apache-2.0 like the rest). A gradient (`#342d40` → `#162a37`,
+145°) and solid presets are there too. No third-party art, audio, fonts, caches or
+activity history are distributed here.
 
 - **Wallpaper**: put an image you own or have permission to use in
   `~/Pictures/Wallpapers` (or pick another folder in Settings → Wallpaper), then

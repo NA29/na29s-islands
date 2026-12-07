@@ -21,8 +21,10 @@ surface of their own, only the terminal is a card (radius 12, accent border
 only when the tab is split). 42px brand row, 36px tab strip, 26px text-only
 status bar and 26px sidebar footer. No wallpaper, no transparency.
 
-**Islands** (`look.style: "islands"`): every section is a panel over the
-wallpaper/gradient and a dim veil. Gap 6, island radius 12, section radius 6;
+**Islands** (`look.style: "islands"`): every section is a panel. By default they
+sit on the theme's dark canvas (`background.on: false`); with the wallpaper on
+they float over `backgrounds/na29-aurora.jpg` (or a gradient, solid or your own
+image) and a dim veil. Gap 6, island radius 12, section radius 6;
 46px brand row, 40px tab strip, 34px status bar with pills and meters, 40px
 footer, so the pane and sidebar edges line up. Pane headers are on. Islands,
 cards and panes have their own opacity (88 / 74 / 83%) when see-through is on.

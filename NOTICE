@@ -18,5 +18,6 @@ Included Lucide/Feather icons retain their ISC/MIT terms:
 see licenses/lucide-feather.txt.
 The Rose Pine palette retains its MIT terms: see licenses/rose-pine.txt.
 
-No fonts, wallpaper artwork, audio assets or Herdr application binaries are
-distributed in this repository. This project is not endorsed by those projects.
+No fonts, third-party wallpaper artwork, audio assets or Herdr application binaries
+are distributed in this repository. The bundled backgrounds/na29-aurora.jpg is original to this
+project. This project is not endorsed by those projects.

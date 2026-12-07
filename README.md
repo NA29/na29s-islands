@@ -12,13 +12,20 @@ and **Islands**, and everything else is adjustable from one Settings panel.
 
 **Two window styles.** *Focused* (the default) keeps the sidebar and bars flat
 and makes the terminal the only raised surface. *Islands* gives every section
-its own rounded panel, with pane headers, a meter-filled status bar and
-optional see-through islands over a wallpaper or gradient. Switch in
-Settings → Appearance.
+its own rounded panel, with pane headers and a meter-filled status bar. Both sit
+on the theme's own dark background by default. Switch in Settings → Appearance.
 
 | Focused | Islands |
 | --- | --- |
 | ![Focused style](docs/hero.png) | ![Islands style with the Attention view and Activity card](docs/islands.png) |
+
+**Wallpaper and see-through islands.** For something fancier, turn on Settings →
+Wallpaper and the See-through switch (or prefix `t`): the islands, cards and panes
+each get their own opacity over a wallpaper, gradient or solid colour, with an
+optional dim. The repo ships an original dark aurora wallpaper for this; pick
+your own images from any folder.
+
+![Islands over the bundled aurora wallpaper, see-through on](docs/wallpaper.png)
 
 **A sidebar for agents.** Three views, picked from the icon next to the heading:
 

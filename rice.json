@@ -7,15 +7,15 @@
     "needs you"
   ],
   "activity.rows": 6,
-  "background.dim": 70,
+  "background.dim": 20,
   "background.fit": "cover",
   "background.gradient": [
     "#342d40",
     "#162a37",
     145
   ],
-  "background.image": "",
-  "background.kind": "gradient",
+  "background.image": "backgrounds/na29-aurora.jpg",
+  "background.kind": "image",
   "background.on": false,
   "background.solid": "#08070c",
   "background.source": "",

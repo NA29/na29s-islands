@@ -22,8 +22,9 @@
   white tile. `mods/sleek-usage/rates.json` is a snapshot of public model prices,
   used only to estimate costs offline.
 
-The package ships a gradient background, a generic wallpaper folder and Herdr's
-default notification sounds. No notification image ships with `my-ping`.
+The package ships an original aurora wallpaper (`backgrounds/na29-aurora.jpg`,
+generated for this repo), gradient and solid presets, a generic wallpaper folder
+and Herdr's default notification sounds. No notification image ships with `my-ping`.
 
 ## Licenses
 
